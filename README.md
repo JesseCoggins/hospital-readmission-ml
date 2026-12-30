@@ -1,6 +1,6 @@
 # Hospital readmission and patient segmentation
 
-**What can hospital records reveal about readmission and patient groups?** I trained a Random Forest on 10,000 hospital records and separately used K-Means and PCA to explore patient segments. The classifier achieved **97.9% held-out accuracy** and **0.999 ROC-AUC**. Its inputs include completed length of stay, so the result applies to discharge-time risk analysis.
+**What can hospital records reveal about readmission and patient groups?** I trained a Random Forest on 7,000 of the 10,000 hospital records and separately used K-Means and PCA to explore patient segments. The classifier achieved **97.9% held-out accuracy** and **0.999 ROC-AUC**. Its inputs include completed length of stay, so the result applies to discharge-time risk analysis.
 
 ![Readmission ROC curves with and without completed length of stay alongside the full-model confusion matrix](assets/readmission-model-evaluation.png)
 
