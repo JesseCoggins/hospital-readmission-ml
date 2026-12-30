@@ -24,7 +24,7 @@ The classifier used 7,000 training, 1,500 validation and 1,500 test records. Fiv
 
 A separate analysis groups patients by similarities in stay, charges and health history. I standardized seven continuous measures, encoded seven yes/no indicators, inspected the elbow plot, and fit a three-group K-Means model. PCA displays the groups in two dimensions.
 
-- One group averaged **9 days** in hospital and **$3,212** in total charges. Another averaged **60 days** and **$7,401**.
+- One group averaged **9 days** in hospital and **$3,212** in charges per day. Another averaged **60 days** and **$7,401** per day.
 - The oldest group averaged **74 years**, and 95% reported high blood pressure.
 
 I left readmission out of the clustering. These averages describe differences in the hospital population and can guide questions about service use. Assigning readmission risk to a group would require a separate outcome analysis.
