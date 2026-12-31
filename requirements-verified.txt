@@ -1,4 +1,4 @@
-# Validation environment: Python 3.13.1.
+# Saved evaluation reproduced on x86_64 with Python 3.13.1.
 # Baseline fitting, selected-model evaluation, feature-timing check and clustering
 # were executed, including the saved evaluation, elbow and PCA plots.
 # Full model ROC-AUC 0.999; without completed length of stay, approximately 0.492.

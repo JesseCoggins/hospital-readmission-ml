@@ -19,3 +19,4 @@ notebooks/y_train.csv
 notebooks/y_val.csv
 notebooks/y_test.csv
 notebooks/medical_cleaned_encoded.csv
+/outputs/
