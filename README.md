@@ -1,6 +1,6 @@
 # Hospital readmission and patient segmentation
 
-**How much does completed length of stay explain the readmission result?** I trained a Random Forest on 7,000 of 10,000 hospital records. It classified **97.9%** of the 1,500 test records correctly. Its ROC-AUC fell from **0.999 to 0.492** when I removed completed length of stay.
+**How much does completed length of stay explain the readmission result?** I trained a Random Forest on 7,000 of 10,000 hospital records. It classified **97.9%** of the 1,500 test records correctly. Its ROC-AUC fell from **0.999 to 0.492** when I removed completed length of stay. Random guessing scores about 0.5, so without it the model does no better than chance.
 
 ![Two ROC curves show the effect of excluding stay length. The full model caught 539 readmissions, missed 11 and flagged 21 other records.](assets/readmission-model-evaluation.png)
 
@@ -33,11 +33,7 @@ I standardized seven numeric features, including a physician visit count, and en
 - One group averaged **9 days** in hospital and **$3,212** in charges per day. Another averaged **60 days** and **$7,401** per day.
 - The oldest group averaged **74 years**. High blood pressure was recorded for **95%** of that group.
 
-The clustering excluded readmission. This version preserves the revised analysis, which uses a count and binary flags alongside continuous measurements. The original prompt requested continuous inputs. These profiles describe the course records. Assessing future risk would require a separate outcome analysis.
-
-### Continuous-only comparison
-
-The final notebook section repeats the grouping with the five continuous measurements. On a fixed 2,000-record sample, two clusters had the highest silhouette score among two through six (0.350 versus 0.320 for three). Keeping three for comparison produces groups of 1,107, 4,648 and 4,245 records. That check uses different inputs, so the group numbers do not identify the same patients as in the original profiles.
+The clustering excluded readmission. This version preserves the revised analysis, which uses a count and binary flags alongside continuous measurements. The original prompt requested continuous inputs. These profiles describe the course records. Assessing future risk would require a separate outcome analysis. [Continuous-only comparison](docs/additional-checks.md)
 
 ## Run it yourself
 
